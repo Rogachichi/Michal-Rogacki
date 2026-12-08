@@ -23,7 +23,7 @@
 
 ## 🚀 Featured Projects
 * **"C# .NET WinForms & SQL Server Warehouse Management System featuring RBAC, advanced data validation, and GDPR data anonymization."(https://github.com/Rogachichi/Warehouse-Management-System.git)** 
-* **"Dog Racing Sim. (Easy VBA Game)."(https://github.com/Rogachichi/DogRacing-VBA.git)** - Easy and fun to use VBA game where you can check your luck or great guessing ability!*.
+* **"TrainBetter App."(https://github.com/Rogachichi/TrainBetterApp)** - A React Native (Expo) and TypeScript fitness tracking app featuring automated weekly workout plans, weight and personal best tracking, interactive muscle visualization, goal management, and a beginner-friendly exercise atlas.*.
 
 ## 📈 GitHub Stats
 <!-- Replace "YOUR_NICK" below with your actual GitHub username -->
