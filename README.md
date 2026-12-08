@@ -30,7 +30,11 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Rogachichi&theme=radical&hide_border=true" alt="GitHub Streak" />
   <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rogachichi&theme=react-dark&hide_border=true" alt="Activity Graph" />
+  <img src="https://img.shields.io/github/stars/Rogachichi?affiliations=OWNER&style=for-the-badge&color=fe428e&labelColor=141321" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/followers/Rogachichi?style=for-the-badge&color=f8d847&labelColor=141321" alt="GitHub Followers" />
+  <img src="https://komarev.com/ghpvc/?username=Rogachichi&style=for-the-badge&color=fe428e&label=PROFILE+VIEWS" alt="Profile Views" />
+  <br /><br />
+  <img src="https://ghchart.rshah.org/fe428e/Rogachichi" alt="Contribution Chart" />
 </div>
 
 ## 📫 Let's Connect
