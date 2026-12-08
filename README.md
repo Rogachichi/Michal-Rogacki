@@ -26,13 +26,11 @@
 * **"TrainBetter App."(https://github.com/Rogachichi/TrainBetterApp)** - A React Native (Expo) and TypeScript fitness tracking app featuring automated weekly workout plans, weight and personal best tracking, interactive muscle visualization, goal management, and a beginner-friendly exercise atlas.*.
 
 ## 📈 GitHub Stats
+
 <div align="center">
-  <a href="https://github.com/Rogachichi">
-    <img src="https://github-readme-stats.vercel.app/api?username=Rogachichi&show_icons=true&theme=radium&hide_border=true" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/Rogachichi?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rogachichi&layout=compact&theme=radium&hide_border=true" alt="Top Languages" />
-  </a>
+  <img src="https://streak-stats.demolab.com/?user=Rogachichi&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rogachichi&theme=react-dark&hide_border=true" alt="Activity Graph" />
 </div>
 
 ## 📫 Let's Connect
